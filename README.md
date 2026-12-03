@@ -119,7 +119,7 @@ npm run preview
 - Acknowledge individual or all alerts (acknowledgement silences UI alarms without bypassing motor safety trips).
 - Export log as JSON for lab submission and project reports.
 
----
+
 
 ## 🔌 ESP32 Hardware Wiring Reference
 
