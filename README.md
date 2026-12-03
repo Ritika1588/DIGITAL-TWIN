@@ -175,7 +175,7 @@ In mission-critical industrial automation, web dashboards and cloud brokers must
 ## 🎓 Viva Demonstration Walkthrough
 
 1. **Nominal State**: Show the live 3D conveyor model running with rollers turning, belt texture translating, and boxes traversing smoothly.
-2. **Ultrasonic Item Detection**: Watch the package pass under the arched ultrasonic sensor. Notice distance drop from 24.5cm to ~6.5cm, beam pulsing emerald, and item count incrementing.
+2. **Ultrasonic Item Detection**: Watch the package pass under the arched ultrasonic sensor. Notice distance drop from 24.5cm to ~6.5cm, beam pulsing emerald.
 3. **Thermal Runaway Demonstration**: Click **"Overheat Motor"**. Watch temperature rise on the card and chart. At 45°C, an amber warning triggers. At 58°C, an automatic **HIGH TEMPERATURE CUTOFF** trips the motor, stops the belt, changes lighting to red, and logs a critical event.
 4. **Safety Reset**: Demonstrate that the operator must acknowledge the condition and click **"Reset Demo"** to re-arm the motor.
 5. **Specification Review**: Click **"ESP32 Specs"** in the top bar to walk the evaluators through pinouts, FreeRTOS dual-core tasking, and MQTT protocol design.
